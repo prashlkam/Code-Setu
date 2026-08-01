@@ -1,4 +1,4 @@
-# Setu
+# Code-Setu
 
 **सेतु — "bridge".** A bridge between a codebase and the people who need to understand it.
 
@@ -52,5 +52,4 @@ PHP, Swift, Scala, Bash, Lua — plus markdown as prose. Anything else is indexe
 with line-window chunking rather than skipped.
 
 ## License
-
-MIT
+GPL Ver 3.0
